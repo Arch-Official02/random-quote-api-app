@@ -1,14 +1,24 @@
 # Random Quote API App
 
-This is a simple app that fetches random quotes from an API.
+A simple web application that fetches and displays random quotes from a public API.
 
 ## Features
-- Fetch random quotes
-- Display author
-- Clean UI
+- Fetch random quotes dynamically
+- Display quote author
+- Clean and responsive UI
+- API integration using JavaScript fetch()
 
 ## API Used
 https://dummyjson.com/quotes/random
 
-## How to run
-Just open index.html in your browser
+## Technologies
+- HTML
+- CSS
+- JavaScript (Fetch API)
+
+## How to Run
+1. Clone the repository
+2. Open index.html in your browser
+
+## GitHub Repository
+https://github.com/Arch-Official02/random-quote-api-app
